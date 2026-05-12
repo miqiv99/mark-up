@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nicoulaj/tauri-schema/v2/schema.json",
+  "productName": "MarkUp",
+  "version": "1.0.0",
+  "identifier": "com.markup.app",
+  "build": {
+    "frontendDist": "../src",
+    "beforeDevCommand": "",
+    "beforeBuildCommand": ""
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "MarkUp - Markdown to PDF",
+        "width": 900,
+        "height": 700,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "plugins": {}
+}

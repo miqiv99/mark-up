@@ -1,0 +1,15 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for MarkUp",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    "dialog:allow-save",
+    "dialog:allow-open",
+    "fs:default",
+    "fs:allow-read",
+    "fs:allow-write",
+    "fs:allow-exists"
+  ]
+}

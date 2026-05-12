@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarkUp - Markdown to PDF</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="logo">MarkUp</h1>
+      <span class="subtitle">Markdown → PDF</span>
+    </header>
+
+    <main class="main">
+      <!-- Drop zone -->
+      <div id="dropzone" class="dropzone">
+        <div class="dropzone-icon">📄</div>
+        <p class="dropzone-text">拖拽 .md 文件到这里</p>
+        <p class="dropzone-hint">或</p>
+        <button id="btn-select" class="btn btn-primary">选择文件</button>
+        <input type="file" id="file-input" accept=".md,.markdown,.txt" hidden>
+      </div>
+
+      <!-- File info & preview -->
+      <div id="workspace" class="workspace hidden">
+        <div class="file-bar">
+          <span id="file-name" class="file-name"></span>
+          <button id="btn-reselect" class="btn btn-secondary btn-sm">重新选择</button>
+        </div>
+
+        <div class="preview-container">
+          <iframe id="preview" class="preview" sandbox="allow-same-origin"></iframe>
+        </div>
+
+        <div class="options">
+          <div class="option-group">
+            <label for="format">页面格式</label>
+            <select id="format">
+              <option value="A4" selected>A4</option>
+              <option value="Letter">Letter</option>
+              <option value="A3">A3</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="margin">边距 (mm)</label>
+            <input type="number" id="margin" value="20" min="0" max="50" step="5">
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="btn-export-html" class="btn btn-secondary btn-lg">导出 HTML</button>
+          <button id="btn-export" class="btn btn-primary btn-lg">导出 PDF</button>
+        </div>
+      </div>
+    </main>
+
+    <div id="status" class="status hidden">
+      <span id="status-text"></span>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

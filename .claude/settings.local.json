@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rustc --version)",
+      "Bash(cargo --version)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(cargo check *)",
+      "Bash(powershell *)",
+      "Bash(npx tauri *)"
+    ]
+  }
+}
